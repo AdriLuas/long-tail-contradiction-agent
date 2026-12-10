@@ -1,0 +1,2 @@
+# No dependencies — Python 3.10+ standard library only.
+# (Playwright is only needed to re-take screenshots: demo/screenshot.py)
