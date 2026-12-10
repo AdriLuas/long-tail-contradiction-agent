@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agen Multi-Sinyal Kontradiktif &amp; Simulasi Stres Likuiditas Solana</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Agen Multi-Sinyal <span>Kontradiktif</span> &amp; Simulasi Stres Likuiditas Solana</h1>
+    <p class="sub">Agen ini tidak memberi satu kesimpulan ala manusia. Ia membenturkan data pasar
+    CoinGecko dengan likuiditas &amp; aliran transaksi Solana, menguji ketahanan token terhadap
+    guncangan, lalu memperdebatkan dua hipotesis berlawanan dari data yang sama.
+    Semua angka dapat dilacak ke sumbernya — tidak ada yang dikarang.</p>
+  </header>
+
+  <div class="search">
+    <input id="q" type="text" placeholder="Ticker atau alamat mint Solana — mis. SOL, BONK" autocomplete="off">
+    <button id="go">Analisis</button>
+  </div>
+  <div class="chips">
+    <span>Contoh:</span>
+    <button class="chip" data-q="SOL">SOL (sehat)</button>
+    <button class="chip" data-q="BONK">BONK</button>
+    <button class="chip" data-q="7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump">TWO (rapuh)</button>
+  </div>
+
+  <div id="status"></div>
+  <div id="error"></div>
+  <div id="results" class="hidden"></div>
+
+  <footer>
+    Data: CoinGecko API (<code>/search</code>, <code>/coins/markets</code>, <code>/coins/{id}/market_chart</code>,
+    <code>/simple/token_price</code>, <code>/onchain/.../tokens</code>) dan GeckoTerminal public API
+    (dataset onchain CoinGecko) untuk data pool. Solana DEX adalah AMM — tidak ada order book;
+    likuiditas diukur dari reserve pool (model constant-product x*y=k, asumsi reserve 50/50).
+    Bukan saran finansial.
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
